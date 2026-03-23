@@ -1,11 +1,11 @@
-import p1 from '../assets/projects/project1.jpeg';
-import p2 from '../assets/projects/project2.jpeg';
-import p3 from '../assets/projects/project3.jpeg';
-import p4 from '../assets/projects/project4.jpeg';
-import p5 from '../assets/projects/project5.jpeg';
-import p6 from '../assets/projects/project6.jpeg';
-import pe1 from '../assets/projects/property_ext_1_1773996706694.png';
-import pe2 from '../assets/projects/property_ext_2_1773996726989.png';
+import p1 from '../assets/projects/project1.jpg';
+import p2 from '../assets/projects/project2.webp';
+import p3 from '../assets/projects/project3.webp';
+import p4 from '../assets/projects/project4.png';
+import p5 from '../assets/projects/project5.gif';
+import p6 from '../assets/projects/project6.jpg';
+import pe1 from '../assets/projects/project7.png';
+import pe2 from '../assets/projects/project8.jpg';
 
 export const properties = [
   {

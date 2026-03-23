@@ -1,26 +1,18 @@
 import React, { useState } from 'react';
 import SectionHeading from '../components/SectionHeading';
 import { FiX, FiZoomIn } from 'react-icons/fi';
-import g1 from '../assets/gallery/gallery1.jpeg';
-import g2 from '../assets/gallery/gallery2.jpeg';
-import g3 from '../assets/gallery/gallery3.jpeg';
-import g4 from '../assets/gallery/gallery4.jpeg';
-import g5 from '../assets/gallery/gallery5.jpeg';
-import gi1 from '../assets/gallery/gallery_int_1_1773996745756.png';
-import gi2 from '../assets/gallery/gallery_int_2_1773996762773.png';
-
 const Gallery = () => {
   const [lightboxOpen, setLightboxOpen] = useState(false);
   const [currentImage, setCurrentImage] = useState('');
 
   const images = [
-    { id: 1, src: g1, alt: "Modern Villa Exterior" },
-    { id: 2, src: g2, alt: "Living Room Design" },
-    { id: 3, src: g3, alt: "Spacious Kitchen" },
-    { id: 4, src: g4, alt: "Luxury Bedroom" },
-    { id: 5, src: g5, alt: "Garden View" },
-    { id: 6, src: gi1, alt: "Luxury Interior" },
-    { id: 7, src: gi2, alt: "Designer Kitchen" },
+    { id: 1, src: "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80", alt: "Modern Villa Exterior" },
+    { id: 2, src: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80", alt: "Living Room Design" },
+    { id: 3, src: "https://images.unsplash.com/photo-1556912173-3bb406ef7e77?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80", alt: "Spacious Kitchen" },
+    { id: 4, src: "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80", alt: "Luxury Bedroom" },
+    { id: 5, src: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80", alt: "Garden View" },
+    { id: 6, src: "https://images.unsplash.com/photo-1600210491369-e753d80a41f3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80", alt: "Luxury Interior" },
+    { id: 7, src: "https://images.unsplash.com/photo-1556909212-d5b604d0c90d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80", alt: "Designer Kitchen" },
   ];
 
   const openLightbox = (image) => {
