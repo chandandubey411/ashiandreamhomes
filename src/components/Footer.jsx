@@ -14,8 +14,10 @@ const Footer = () => {
             <Link to="/" className="flex items-center gap-2">
               <img src={logo} alt="Ashiana Dream Homes" className="h-12 w-auto object-contain bg-white rounded-lg p-1" />
               <div className="flex flex-col">
-                <span className="font-bold text-xl leading-tight text-white">Ashiana <span className="text-secondary">Dream</span></span>
-                <span className="text-xs text-gray-400 tracking-widest font-medium uppercase">Homes</span>
+                <span className="font-bold text-xl leading-tight">
+                  <span className="text-[#FFC000]">Ashiana</span> <span className="text-[#ED1C24]">Dream</span>
+                </span>
+                <span className="text-xs text-[#2D6A42] tracking-widest font-bold uppercase mt-0.5">Homes</span>
               </div>
             </Link>
             <p className="text-sm leading-relaxed text-gray-400">
@@ -92,7 +94,7 @@ const Footer = () => {
       <div className="border-t border-gray-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-sm text-gray-500">
-            &copy; {new Date().getFullYear()} Ashiana Dream Homes. All rights reserved.
+            &copy; {new Date().getFullYear()} <span className="text-[#FFC000]">Ashiana</span> <span className="text-[#ED1C24]">Dream</span> <span className="text-[#2D6A42]">Homes</span>. All rights reserved.
           </p>
           <div className="flex space-x-4 text-sm text-gray-500">
             <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>

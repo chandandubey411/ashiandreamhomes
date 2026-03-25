@@ -8,7 +8,7 @@ const Testimonials = () => {
       id: 1,
       name: "Rajesh Kumar",
       role: "Homebuyer",
-      content: "Ashiana Dream Homes made finding our dream house in Raj Nagar Extension a breeze. Their transparency and professionalism are unmatched in the area.",
+      content: <><span className="text-[#FFC000]">Ashiana</span> <span className="text-[#ED1C24]">Dream</span> <span className="text-[#2D6A42]">Homes</span> made finding our dream house in Raj Nagar Extension a breeze. Their transparency and professionalism are unmatched in the area.</>,
       rating: 5,
     },
     {

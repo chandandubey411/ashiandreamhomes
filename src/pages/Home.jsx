@@ -15,7 +15,7 @@ const Home = () => {
       id: 1,
       name: "Rajesh Kumar",
       role: "Homebuyer",
-      content: "Ashiana Dream Homes made finding our dream house in Raj Nagar Extension a breeze. Their transparency and professionalism are unmatched in the area.",
+      content: <><span className="text-[#FFC000]">Ashiana</span> <span className="text-[#ED1C24]">Dream</span> <span className="text-[#2D6A42]">Homes</span> made finding our dream house in Raj Nagar Extension a breeze. Their transparency and professionalism are unmatched in the area.</>,
       rating: 5,
     },
     {
@@ -62,7 +62,7 @@ const Home = () => {
         {/* Content */}
         <div className="relative z-10 text-center px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto">
           <span className="inline-block py-1.5 px-4 mb-6 text-sm font-bold tracking-widest text-secondary uppercase bg-white/10 backdrop-blur-md rounded-full border border-white/20">
-            Welcome to Ashiana Dream Homes
+            Welcome to <span className="text-[#FFC000]">Ashiana</span> <span className="text-[#ED1C24]">Dream</span> <span className="text-[#2D6A42]">Homes</span>
           </span>
           <h1 className="text-4xl md:text-5xl lg:text-7xl font-bold text-white mb-6 leading-tight">
             Find Your Dream Home in <span className="text-secondary">Raj Nagar Extension</span>
@@ -133,7 +133,7 @@ const Home = () => {
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <SectionHeading 
-            title="Why Choose Ashiana Dream Homes?" 
+            title={<>Why Choose <span className="text-[#FFC000]">Ashiana</span> <span className="text-[#ED1C24]">Dream</span> <span className="text-[#2D6A42]">Homes</span>?</>} 
             subtitle="The Ashiana Advantage" 
             description="We combine local expertise with transparent practices to ensure you get the best property deals."
           />
