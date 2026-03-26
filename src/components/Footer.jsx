@@ -67,13 +67,13 @@ const Footer = () => {
                 <div className="mt-1 w-8 h-8 rounded-full bg-gray-800 flex items-center justify-center shrink-0">
                   <FiMapPin className="text-secondary" />
                 </div>
-                <span className="text-sm">FF7, Raj Nagar Extension,<br />Ghaziabad, Uttar Pradesh 201003</span>
+                <span className="text-sm">Shop No-11, Ajnara integrity,<br /> Raj Nagar Extension Rd, Raj Nagar Extension, Ghaziabad,<br/>Uttar Pradesh 201003, India</span>
               </li>
               <li className="flex items-center gap-3">
                 <div className="w-8 h-8 rounded-full bg-gray-800 flex items-center justify-center shrink-0">
                   <FiPhoneCall className="text-secondary" />
                 </div>
-                <a href="tel:08800770072" className="text-sm hover:text-white transition-colors">08800770072</a>
+                <a href="tel:08800770072" className="text-sm hover:text-white transition-colors font-bold">08800770072</a>
               </li>
               <li className="flex items-start gap-3">
                 <div className="mt-1 w-8 h-8 rounded-full bg-gray-800 flex items-center justify-center shrink-0">

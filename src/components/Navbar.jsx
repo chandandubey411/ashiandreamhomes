@@ -58,7 +58,7 @@ const Navbar = () => {
               className="flex items-center gap-2 bg-primary text-white px-5 py-2.5 rounded-full font-medium hover:bg-blue-900 transition-colors shadow-lg shadow-primary/30"
             >
               <FiPhoneCall />
-              <span>08800770072</span>
+              <span className="font-extrabold">08800770072</span>
             </a>
           </div>
 

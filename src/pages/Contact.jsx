@@ -64,7 +64,7 @@ const Contact = () => {
                   </div>
                   <div>
                     <h4 className="font-semibold text-gray-900 text-lg">Office Address</h4>
-                    <p className="text-gray-600 mt-1">FF7, Raj Nagar Extension,<br />Ghaziabad, Uttar Pradesh 201003</p>
+                    <p className="text-gray-600 mt-1">Shop No-11, Ajnara integrity, Raj Nagar Extension Rd,<br /> Raj Nagar Extension, Ghaziabad, Uttar Pradesh 201003, India</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-4">
@@ -73,7 +73,7 @@ const Contact = () => {
                   </div>
                   <div>
                     <h4 className="font-semibold text-gray-900 text-lg">Phone Number</h4>
-                    <a href="tel:08800770072" className="text-gray-600 mt-1 hover:text-primary transition-colors inline-block">08800770072</a>
+                    <a href="tel:08800770072" className="text-gray-600 mt-1 hover:text-primary transition-colors inline-block font-bold">08800770072</a>
                   </div>
                 </div>
                 <div className="flex items-start gap-4">
