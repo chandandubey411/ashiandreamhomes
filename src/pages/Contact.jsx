@@ -64,7 +64,7 @@ const Contact = () => {
                   </div>
                   <div>
                     <h4 className="font-semibold text-gray-900 text-lg">Office Address</h4>
-                    <p className="text-gray-600 mt-1">FF7, Raj Nagar Extension,<br /> Ghaziabad, Uttar Pradesh 201003</p>
+                    <p className="text-gray-600 mt-1">FF-7 , AJNARA INTEGRITY MARKET <br /> RAJNAGAR EXT GHAZIABAD</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-4">

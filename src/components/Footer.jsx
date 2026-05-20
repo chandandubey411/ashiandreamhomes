@@ -67,7 +67,7 @@ const Footer = () => {
                 <div className="mt-1 w-8 h-8 rounded-full bg-gray-800 flex items-center justify-center shrink-0">
                   <FiMapPin className="text-secondary" />
                 </div>
-                <span className="text-sm">FF7, Raj Nagar Extension, <br /> Ghaziabad, Uttar Pradesh 201003</span>
+                <span className="text-sm">FF-7 , AJNARA INTEGRITY MARKET <br /> RAJNAGAR EXT GHAZIABAD</span>
               </li>
               <li className="flex items-center gap-3">
                 <div className="w-8 h-8 rounded-full bg-gray-800 flex items-center justify-center shrink-0">
